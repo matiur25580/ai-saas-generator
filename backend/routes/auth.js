@@ -168,7 +168,7 @@ async function verifyOtp(email, purpose, submittedOtp) {
           expiresAt: { $cond: [{ $gte: ['$failedAttempts', 5] }, new Date(now.getTime() + OTP_LOCK_MS), '$expiresAt'] }
         } }
       ],
-      { new: true }
+      { returnDocument: 'after', updatePipeline: true }
     );
     const updated = await Otp.findById(record._id).select('failedAttempts');
     if (updated?.failedAttempts >= 5) {
