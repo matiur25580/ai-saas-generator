@@ -371,3 +371,81 @@ The backend package currently declares `ISC`; check the repository's root-level 
 - Email: [rahamanmatiur397@gmail.com](mailto:rahamanmatiur397@gmail.com)
 
 Built with React, Vite, Node.js, Express, MongoDB, Gemini, and Brevo.
+
+---
+
+## Dashboard Gallery
+
+Explore 12 illustrative Draftline workspaces for the writing studio, AI generation, prompt library, documents, credits, subscriptions, account security, content history, collaboration, template performance, review and analytics. Sample metrics are for visual explanation only and do not represent live users, model usage or billing records.
+
+### 01. Writing Studio Overview
+
+Generation activity, workspace usage, credit balance and writing quality indicators.
+
+![Writing Studio Overview dashboard preview](docs/readme-dashboard-gallery/dashboard-01.svg)
+
+### 02. AI Content Generator
+
+Prompt workspace, content formats, generation history and output controls.
+
+![AI Content Generator dashboard preview](docs/readme-dashboard-gallery/dashboard-02.svg)
+
+### 03. Prompt Library
+
+Reusable prompt templates, categories, favorites and prompt performance.
+
+![Prompt Library dashboard preview](docs/readme-dashboard-gallery/dashboard-03.svg)
+
+### 04. Document Workspace
+
+Draft documents, editing status, saved versions and collaboration activity.
+
+![Document Workspace dashboard preview](docs/readme-dashboard-gallery/dashboard-04.svg)
+
+### 05. AI Usage & Credits
+
+Credit consumption, plan limits, usage trends and balance monitoring.
+
+![AI Usage & Credits dashboard preview](docs/readme-dashboard-gallery/dashboard-05.svg)
+
+### 06. Subscription & Billing
+
+Plan status, subscription renewals, invoices and billing history.
+
+![Subscription & Billing dashboard preview](docs/readme-dashboard-gallery/dashboard-06.svg)
+
+### 07. Account & Security
+
+Verified account status, active sessions, password controls and recovery.
+
+![Account & Security dashboard preview](docs/readme-dashboard-gallery/dashboard-07.svg)
+
+### 08. Content History
+
+Previous generations, saved outputs, filters and export actions.
+
+![Content History dashboard preview](docs/readme-dashboard-gallery/dashboard-08.svg)
+
+### 09. Team & Collaboration
+
+Workspace members, shared documents, invitations and access roles.
+
+![Team & Collaboration dashboard preview](docs/readme-dashboard-gallery/dashboard-09.svg)
+
+### 10. Template Performance
+
+Template usage, completion trends, content types and user feedback.
+
+![Template Performance dashboard preview](docs/readme-dashboard-gallery/dashboard-10.svg)
+
+### 11. Quality & Review
+
+Output review queue, edit rates, feedback and content quality checks.
+
+![Quality & Review dashboard preview](docs/readme-dashboard-gallery/dashboard-11.svg)
+
+### 12. Workspace Analytics
+
+Usage by feature, engagement, retention and generation trends.
+
+![Workspace Analytics dashboard preview](docs/readme-dashboard-gallery/dashboard-12.svg)
